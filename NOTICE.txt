@@ -1,0 +1,29 @@
+Culinary Construct - Unofficial Minecraft 1.21.1 NeoForge Port (Hollow Edition)
+==============================================================================
+
+Original Mod: Culinary Construct
+Original Author: TheIllusiveC4 / Illusive Soulworks
+Original Repository: https://github.com/illusivesoulworks/culinaryconstruct
+Original CurseForge: https://www.curseforge.com/minecraft/mc-mods/culinary-construct
+Original License: GNU Lesser General Public License v3.0 or later (LGPL-3.0-or-later)
+
+Port to Minecraft 1.21.1 NeoForge:
+Ported by Hollow (2026)
+
+This is an UNOFFICIAL community port of Culinary Construct from Minecraft 1.20.2
+(Forge) to Minecraft 1.21.1 (NeoForge). It is not affiliated with or endorsed by
+TheIllusiveC4 or Illusive Soulworks.
+
+Summary of Changes in this Port:
+- Migrated loader from Forge 1.20.2 to NeoForge 1.21.1 (Java 21).
+- Migrated item NBT storage to Minecraft 1.21 Data Components (culinaryconstruct:food_data).
+- Replaced SpectreLib config dependency with native NeoForge ModConfigSpec (zero external dependencies).
+- Migrated Forge Capabilities to NeoForge 1.21 ItemCapability API.
+- Migrated networking from SimpleChannel to NeoForge CustomPacketPayload.
+- Migrated advancement trigger and datapack resource paths to Minecraft 1.21.1 format.
+- Updated dynamic sandwich and food bowl item models for NeoForge 1.21.1 geometry API.
+- Added Brazilian Portuguese (pt_br) translation.
+
+In accordance with the GNU Lesser General Public License v3.0 or later, this port
+remains open source under the same LGPL-3.0-or-later license (see COPYING and
+COPYING.LESSER included in this archive).

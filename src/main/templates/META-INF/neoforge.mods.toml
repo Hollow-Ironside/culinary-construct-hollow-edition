@@ -1,0 +1,31 @@
+modLoader="javafml"
+loaderVersion="${loader_version_range}"
+license="${mod_license}"
+logoBlur=false
+
+[[mods]]
+modId="${mod_id}"
+version="${mod_version}"
+displayName="${mod_name}"
+logoFile="culinaryconstruct_icon.png"
+authors="Illusive Soulworks (TheIllusiveC4), Hollow (1.21.1 NeoForge Port)"
+credits="Original mod by TheIllusiveC4 / Illusive Soulworks. Unofficial 1.21.1 NeoForge port by Hollow."
+description='''
+Unofficial Minecraft 1.21.1 NeoForge port of Culinary Construct by TheIllusiveC4 / Illusive Soulworks.
+Make custom sandwiches and bowls/stews out of your favorite food items! And maybe your not so favorite. Anything's possible!
+Licensed under LGPL-3.0-or-later.
+'''
+
+[[dependencies.${mod_id}]]
+    modId="neoforge"
+    type="required"
+    versionRange="[21.1,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.${mod_id}]]
+    modId="minecraft"
+    type="required"
+    versionRange="${minecraft_version_range}"
+    ordering="NONE"
+    side="BOTH"
